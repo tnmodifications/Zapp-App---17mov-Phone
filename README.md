@@ -27,7 +27,7 @@ A player-run ride service for your FiveM server. Passengers book trips from thei
 
 
 
-<img width="720" height="1432" alt="image" src="https://github.com/user-attachments/assets/6f1144f8-ffae-467c-b06c-2e3adc2551b4" />
-<img width="720" height="1432" alt="image" src="https://github.com/user-attachments/assets/930fd00d-6aac-4aa8-89c4-a6ca715fad08" />
-<img width="720" height="1432" alt="image" src="https://github.com/user-attachments/assets/e5e5dc9c-604a-48f8-b42e-78ffa7f7e57e" />
-<img width="720" height="1432" alt="image" src="https://github.com/user-attachments/assets/fe0fb015-f1f0-43d8-a67c-0a6cd285fdc7" />
+<img width="180" alt="Ride booking" src="https://github.com/user-attachments/assets/6f1144f8-ffae-467c-b06c-2e3adc2551b4" />
+<img width="180" alt="Active ride" src="https://github.com/user-attachments/assets/930fd00d-6aac-4aa8-89c4-a6ca715fad08" />
+<img width="180" alt="Driver view" src="https://github.com/user-attachments/assets/e5e5dc9c-604a-48f8-b42e-78ffa7f7e57e" />
+<img width="180" alt="Ride history" src="https://github.com/user-attachments/assets/fe0fb015-f1f0-43d8-a67c-0a6cd285fdc7" />
