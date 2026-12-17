@@ -25,7 +25,7 @@ A player-run ride service for your FiveM server. Passengers book trips from thei
 | **Requirements** | 17mov Phone, ox_lib, oxmysql, OneSync |
 | **Languages** | English by default, German included |
 
-
+Support: https://discord.com/invite/ZnKMNSwJPm
 
 <img width="180" alt="Ride booking" src="https://github.com/user-attachments/assets/6f1144f8-ffae-467c-b06c-2e3adc2551b4" />
 <img width="180" alt="Active ride" src="https://github.com/user-attachments/assets/930fd00d-6aac-4aa8-89c4-a6ca715fad08" />
